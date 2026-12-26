@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Forever Raid Reminder - zhCN
+## Title-zhCN: 无限团本提醒 · 简体中文
+## Notes-zhCN: 汉化团队检查、个人补货、就位确认和消耗品提示。
+## Version: 1.0.1
+## Dependencies: ForeverRaidReminder
+
+Status.lua
